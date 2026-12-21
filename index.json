@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "title": "BrainStaff plugins",
+  "description": "DSH plugins maintained by BrainStaff.",
+  "plugins": [
+    {
+      "name": "@brainstaff/dsh-image-base64",
+      "title": "PNG request images",
+      "description": "Converts WebP model-request images to base64 PNG for DSH Desktop.",
+      "icon": "icons/dsh-image-base64.svg",
+      "author": "BrainStaff",
+      "homepage": "https://github.com/brainstaff/dsh-image-base64",
+      "repository": {
+        "url": "https://github.com/brainstaff/dsh-image-base64"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797850686,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/brainstaff/dsh-image-base64",
+            "commit": "bda33d5dc4570372c01438534123e239e457a8c1"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}

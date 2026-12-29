@@ -7,7 +7,7 @@ This repository contains the plugin index and icons for BrainStaff DeepSeek Harn
 `index.json` lists the plugins available to DeepSeek Harness. It currently includes:
 
 - **@brainstaff/dsh-image-base64** — Converts WebP model-request images to base64 PNG for DSH Desktop.
-  - Version: `0.1.0`
+  - Version: `0.1.1`
   - [Plugin repository](https://github.com/brainstaff/dsh-image-base64)
 
 ## Repository contents

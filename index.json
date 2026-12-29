@@ -15,6 +15,18 @@
       },
       "versions": [
         {
+          "version": "0.1.1",
+          "publishTimestamp": 1798535424,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/brainstaff/dsh-image-base64",
+            "commit": "01599ff17f35499cd82b2fdafb418dae8938ea82"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        },
+        {
           "version": "0.1.0",
           "publishTimestamp": 1797850686,
           "source": {
